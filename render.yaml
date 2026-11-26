@@ -34,7 +34,7 @@ services:
           property: password
 databases:
   - name: event_sales
-    databaseName: event_sales
+    databaseName: eventsales-db
     user: eventsales
     postgresMajorVersion: "16"
     plan: free
